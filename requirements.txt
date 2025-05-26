@@ -1,0 +1,4 @@
+pix2text
+pyperclip
+Pillow
+pyttsx3
