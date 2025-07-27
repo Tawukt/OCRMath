@@ -18,6 +18,7 @@ img = ImageGrab.grabclipboard()
 if type(img) != BmpImagePlugin.DibImageFile and type(img) != PngImagePlugin.PngImageFile:
     #engine.say("error")
     #engine.runAndWait()
+    print("error") #to work with scripting
     exit()
 
 p2t = Pix2Text.from_config()
@@ -26,5 +27,6 @@ out = p2t.recognize_formula(
 )
 
 pyperclip.copy("$$"+out+"$$")
+print("success") #to work with scripting
 #engine.say("copied")
 #engine.runAndWait()
